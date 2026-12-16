@@ -1,6 +1,6 @@
 # Account Deletion
 
-This account deletion policy applies to the Glorius app for mobile devices, operated by Abdurrahman Samgar (the "Service Provider").
+This account deletion policy applies to the Glorius app for mobile devices, operated by Burak Yaman (the "Service Provider").
 
 ## How to Delete Your Account
 
@@ -40,4 +40,4 @@ Some data may be retained after account deletion where required by law or by our
 
 ## Contact Us
 
-If you have any questions about account deletion, please contact the Service Provider at **info@trinexo.io**.
+If you have any questions about account deletion, please contact the Service Provider at **glorius@trinexo.io**.
