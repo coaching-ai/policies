@@ -1,6 +1,6 @@
 # Privacy Policy
 
-This privacy policy applies to the Glorius app for mobile devices, together with any related services operated by Abdurrahman Samgar (collectively, the "Application"). Abdurrahman Samgar is hereby referred to as the "Service Provider".
+This privacy policy applies to the Glorius app for mobile devices, together with any related services operated by Burak Yaman (collectively, the "Application"). Burak Yaman is hereby referred to as the "Service Provider".
 
 ## Information Collection and Use
 
