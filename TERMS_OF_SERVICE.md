@@ -1,6 +1,6 @@
 # Terms of Service
 
-By downloading or using the Glorius mobile application and website operated by Abdurrahman Samgar ("Abdurrahman Samgar", "we", "us", or "our"), you agree to these Terms of Service.
+By downloading or using the Glorius mobile application and website operated by Burak Yaman ("Burak Yaman", "we", "us", or "our"), you agree to these Terms of Service.
 
 ## Scope of Services and Eligibility
 
